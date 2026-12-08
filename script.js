@@ -453,7 +453,7 @@ requestAnimationFrame(raf);
   const form = document.getElementById('contactForm');
   if (!form) return;
 
-  const WHATSAPP_NUMBER = '923223399125'; // Farooq's WhatsApp, country code + number, no leading 0 or +
+  const WHATSAPP_NUMBER = '923322100970'; // Wasif WhatsApp, country code + number, no leading 0 or +
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
